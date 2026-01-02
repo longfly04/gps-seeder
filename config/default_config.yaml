@@ -1,0 +1,103 @@
+communication:
+  enable_rtu: false
+  enable_tcp: true
+  modbus_host: 192.168.1.100
+  modbus_max_retries: 3
+  modbus_port: 502
+  modbus_timeout: 1.0
+  response_timeout: 0.5
+  rtu_baudrate: 19200
+  rtu_port: /dev/ttyRS485
+config_path: config/
+data_path: data/
+encoder:
+  direction_threshold: 0.01
+  enable_direction_detection: true
+  min_update_frequency: 100.0
+  port: /dev/ttyUSB1
+  pulses_per_revolution: 40000
+  wheel_diameter: 0.5
+export_path: data/export/
+fusion:
+  enable_encoder_weighting: true
+  enable_gnss_weighting: true
+  initial_uncertainty: 1.0
+  measurement_noise: 0.1
+  method: kalman
+  min_confidence: 0.1
+  prediction_timeout: 120.0
+  process_noise: 0.01
+gps:
+  baudrate: 115200
+  enable_rtk: true
+  max_hdop: 5.0
+  min_satellites: 4
+  port: /dev/ttyUSB0
+  rtcm_port: 2101
+  rtcm_server: ''
+  rtk_timeout: 30.0
+  signal_loss_threshold: 2.0
+  timeout: 5.0
+  update_frequency: 10.0
+logging:
+  backup_count: 10
+  console_output: true
+  database_path: data/logs/seeder.db
+  debug_level: INFO
+  debug_mode: false
+  enable_database: true
+  enable_file: true
+  level: INFO
+  log_control_commands: false
+  log_fusion_data: false
+  log_performance: false
+  log_sensor_data: false
+  max_file_size: 104857600
+  retention_days: 30
+logs_path: data/logs/
+plans_path: data/plans/
+seeder:
+  default_switch_duration: 0.1
+  motor_acceleration: 500.0
+  motor_deceleration: 500.0
+  motor_max_speed: 1000.0
+  motor_min_speed: 10.0
+  pulse_generation_frequency: 1000.0
+  pulse_tolerance: 0.05
+  switch_count: 4
+seeding:
+  default_plot_interval: 1.0
+  default_plot_length: 5.0
+  default_seed_density: 25
+  lookahead_distance: 5.0
+  max_plot_interval: 5.0
+  max_plot_length: 100.0
+  max_seed_density: 100
+  min_plot_interval: 0.5
+  min_plot_length: 1.0
+  min_seed_density: 10
+  route_tolerance: 0.1
+system:
+  cache_size_limit: 1000
+  cache_timeout: 3600
+  control_response_time: 0.1
+  debug_mode: false
+  description: 基于多传感器融合定位的智能化精细播种机控制系统
+  max_threads: 4
+  name: 智能育种系统
+  position_accuracy: 0.02
+  position_update_frequency: 50.0
+  seed_spacing_accuracy: 0.02
+  seeding_depth_accuracy: 0.005
+  version: 1.0.0
+ui:
+  chart_update_interval: 0.5
+  enable_fullscreen: false
+  language: zh-CN
+  map_default_zoom: 1.0
+  map_zoom_max: 100.0
+  map_zoom_min: 0.1
+  theme: light
+  update_frequency: 5.0
+  window_height: 800
+  window_width: 1200
